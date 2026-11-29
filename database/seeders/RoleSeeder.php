@@ -26,7 +26,7 @@ class RoleSeeder extends Seeder
                 'first_name' => 'Super',
                 'last_name' => 'Admin',
                 'username' => 'superadmin',
-                'password' => Hash::make('123456'),
+                'password' => Hash::make('@4E$_1sZDf'),
                 'type' => 'admin',
             ]
             
