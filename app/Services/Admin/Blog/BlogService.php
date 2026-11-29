@@ -74,8 +74,8 @@ class BlogService extends BaseModelService{
             $blog->faqs()->sync($this->data['faq_ids'] ?? []);
         }
 
-        if (array_key_exists('related_blog_ids', $this->data)) {
-            $blog->relatedBlogs()->sync($this->data['related_blog_ids'] ?? []);
+        if (array_key_exists('related_blogs', $this->data)) {
+            $blog->relatedBlogs()->sync($this->data['related_blogs'] ?? []);
         }
     }
 
