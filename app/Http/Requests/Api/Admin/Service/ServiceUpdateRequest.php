@@ -37,7 +37,7 @@ class ServiceUpdateRequest extends FormRequest
             'slug' => 'required|array|min:1',
             'slug.*'=>'required|max:255',
             'small_des' => 'nullable|max:255',
-            'des.*'=>'nullable|max:5000',
+            'des.*'=>'nullable|max:50000',
             'meta_title.*' => 'nullable|max:255',
             'meta_des.*' => 'nullable|max:255',
             
