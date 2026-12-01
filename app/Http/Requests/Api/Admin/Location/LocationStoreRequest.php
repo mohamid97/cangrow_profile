@@ -37,7 +37,7 @@ class LocationStoreRequest extends FormRequest
             "region.*"=>'nullable|string:max:255',
             "phones.*"=>'nullable',
             'emails.*'=>'nullable',
-            'map'=>'nullable|url|max:255',
+            'map'=>'nullable|url|max:50000',
         ];
     }
 
