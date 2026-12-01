@@ -82,7 +82,7 @@ trait HandlesResourceTranslations
             }
 
             foreach ($notTranslatedFields as $notTranslatedField) {
-                if (in_array($notTranslatedField, ['image', 'logo', 'photo', 'icon', 'category_image', 'product_image', 'breadcrumb', 'thumbnail'], true)) {
+                if (in_array($notTranslatedField, ['image', 'logo','blog_image', 'photo', 'icon', 'category_image', 'product_image', 'breadcrumb', 'thumbnail'], true)) {
                     $translations[$index][$notTranslatedField] = $this->getImageUrl($item->$notTranslatedField);
                     continue;
                 }
